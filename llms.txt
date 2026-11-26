@@ -1,0 +1,46 @@
+# mof1re
+
+> Browserless web scrapers published on the Apify Store by Vladimir, an independent developer. 18 scrapers for reviews, products, real estate, business directories, jobs and text. Each one calls the same endpoints the official apps and sites use, so there is no headless browser. Some scrapers are free, the rest are billed per event.
+
+Site: https://wow4er.github.io/
+Apify profile: https://apify.com/mof1re
+
+## Reviews
+
+- [Yelp](https://apify.com/mof1re/yelp-scraper-pro-all-in-one): business listings, reviews, photos and videos in one run
+- [Trustpilot](https://apify.com/mof1re/trustpilot-reviews-scraper-bypass-limit): company reviews and ratings, goes past the per-filter result limit
+- [Tripadvisor](https://apify.com/mof1re/tripadvisor-reviews-scraper-browserless): hotel, restaurant and attraction reviews with full filters
+- [Tripadvisor Free](https://apify.com/mof1re/free-tripadvisor-reviews-scraper): free Tripadvisor reviews scraper
+- [Booking.com](https://apify.com/mof1re/booking-reviews-scraper-browserless): guest reviews for Booking.com properties
+- [Booking.com Free](https://apify.com/mof1re/free-booking-reviews-scraper): free Booking.com reviews scraper
+- [Airbnb](https://apify.com/mof1re/airbnb-reviews-scraper-browserless): guest reviews for Airbnb listings with sorting and filters
+- [Expedia](https://apify.com/mof1re/expedia-reviews-scraper): fast and lightweight Expedia property reviews
+- [Ulta Beauty](https://apify.com/mof1re/ulta-reviews-scraper): product reviews and ratings from Ulta.com
+- [Walmart Reviews](https://apify.com/mof1re/walmart-reviews-scraper): Walmart product reviews
+
+## Products
+
+- [Walmart Products](https://apify.com/mof1re/walmart-products-scraper): search or open products by URL or ID, variations as a separate dataset
+- [Woolworths NZ](https://apify.com/mof1re/woolworths-new-zealand-scraper): products, prices and specials from Woolworths New Zealand
+- [Bunnings](https://apify.com/mof1re/bunnings-scraper): all-in-one Bunnings product listings
+
+## Real estate
+
+- [Zillow](https://apify.com/mof1re/zillow-scraper): homes for sale, for rent and recently sold
+
+## Business directories
+
+- [Yellowpages](https://apify.com/mof1re/yellowpages-scraper): search and business details
+
+## Jobs
+
+- [Arbeitsagentur](https://apify.com/mof1re/arbeitsagentur-scraper): job ads from the German Federal Employment Agency, with contacts
+
+## Text and transcripts
+
+- [YouTube Transcript](https://apify.com/mof1re/youtube-transcript-scraper-ai-translatiton): captions with AI processing and translation
+- [DeepL Translator](https://apify.com/mof1re/deepl-bulk-text-translator): bulk text translation with DeepL
+
+## Optional
+
+- [Apify profile](https://apify.com/mof1re): all scrapers, pricing and run history
